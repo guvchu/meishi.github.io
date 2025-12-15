@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美味食谱分享</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">美食分享</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#recipes">食谱库</a></li>
+                <li><a href="#add-recipe">添加食谱</a></li>
+                <li><a href="#about">关于我们</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 首页 -->
+        <section id="home" class="hero" style="background-image: url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+            <div class="hero-overlay">
+                <div class="container">
+                    <h1>欢迎来到美食分享世界</h1>
+                    <p>发现、分享、享受世界各地的美食</p>
+                    <button class="cta-button" onclick="scrollToSection('#recipes')">浏览食谱</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 食谱库 -->
+        <section id="recipes" class="recipes-section">
+            <div class="container">
+                <h2>热门食谱</h2>
+                <div class="recipe-grid" id="recipeGrid">
+                    <!-- 食谱卡片将通过 JavaScript 动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 添加食谱 -->
+        <section id="add-recipe" class="add-recipe-section">
+            <div class="container">
+                <h2>分享您的食谱</h2>
+                <form id="recipeForm">
+                    <div class="form-group">
+                        <label for="recipeName">食谱名称</label>
+                        <input type="text" id="recipeName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipeDesc">简短描述</label>
+                        <input type="text" id="recipeDesc" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="recipeImage">食谱图片链接</label>
+                        <input type="text" id="recipeImage" placeholder="https://example.com/image.jpg">
+                    </div>
+                    <div class="form-group">
+                        <label for="ingredients">食材 (每行一个)</label>
+                        <textarea id="ingredients" placeholder="例如：鸡蛋 2个&#10;面粉 200g" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="instructions">制作步骤 (每行一步)</label>
+                        <textarea id="instructions" placeholder="例如：1. 将鸡蛋打散&#10;2. 加入面粉搅拌均匀" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="prepTime">准备时间 (分钟)</label>
+                        <input type="number" id="prepTime" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="difficulty">难度等级</label>
+                        <select id="difficulty">
+                            <option value="简单">简单</option>
+                            <option value="中等">中等</option>
+                            <option value="困难">困难</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">提交食谱</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 关于我们 -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>关于我们</h2>
+                <p>美食分享是一个为热爱烹饪的人们打造的平台。我们相信食物是连接人与文化的桥梁。</p>
+                <p>无论你是专业厨师还是厨房新手，这里都欢迎你来分享你的美食心得。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 美食分享. 版权所有.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
